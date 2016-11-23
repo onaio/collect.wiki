@@ -8,6 +8,8 @@ We have tried as much as possible to leave all classes that were originally in t
 
 All newly added classes, and classes that we consider too diverged from what is in upstream are put in the `io.ona.collect.android` package.
 
+### Pulling Changes From ODK Collect
+
 When rebasing Ona Collect's git history on-top of ODK Collect's, take note of the following:
 
  1. Any newly added classes in `org.odk.collect.android.provider` should be moved to `io.ona.collect.android.provider`
