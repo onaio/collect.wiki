@@ -2,9 +2,9 @@ Versions on Ona Collect have two parts, separated by a hyphen; the major version
 
 
 ```
-                                             Major           Minor
-                                            Version         Version
-                                               |____      _____|
-                                                    |    |
-                                                 1.4.11-213
+                                   Major           Minor
+                                  Version         Version
+                                     |____      _____|
+                                          |    |
+                                       1.4.11-213
 ```
