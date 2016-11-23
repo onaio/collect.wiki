@@ -1,4 +1,4 @@
-# Welcome to the collect wiki!
+Welcome to the Ona Collect wiki!
 
 Ona Collect is a fork of ODK Collect that still periodically pulls changes from the ODK Collect codebase. This wiki contains:
 
