@@ -4,4 +4,5 @@ Ona Collect is a fork of ODK Collect that still periodically pulls changes from 
 
  - [Code Structure and Pulling Changes From ODK Collect](./Code-Structure-and-Pulling-Changes-From-ODK-Collect)
  - [List of Custom Features](./List-of-Custom-Features)
+ - [Versioning](./Versioning)
  - [Known Issues](./Known-Issues)
