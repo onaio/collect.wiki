@@ -14,3 +14,4 @@ When rebasing Ona Collect's git history on-top of ODK Collect's, take note of th
 
  1. Any newly added classes in `org.odk.collect.android.provider` should be moved to `io.ona.collect.android.provider`
  2. Any changes in `org.odk.collect.android.activities.SplashScreenActivity` should be reviewed and potentially copied over to `io.ona.collect.android.activities.LoginActivity`. The `SplashScreenActivity` is deprecated in Ona Collect, and replaced with `LoginActivity`
+ 3. Replace all instances of `import org.odk.collect.android.R` with `import io.ona.collect.android.R`
